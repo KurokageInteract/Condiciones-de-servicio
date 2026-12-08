@@ -1,4 +1,3 @@
-# Condiciones-de-servicio
 # Condiciones del Servicio — Kurokage
 
 **Versión:** 1.0  
