@@ -8,8 +8,8 @@
 Kurokage es un videojuego desarrollado y publicado por Ricardo Escalona, bajo el nombre Kurokage Interactive, en España.
 
 - Correo electrónico de soporte: Kurokageinteracive@gmail.com
-- Domicilio del prestador: [completar]
-- NIF del prestador: [completar]
+- Domicilio del prestador: Rua Extremadura Vigo Pontevedra
+- NIF del prestador: Z2827785D
 
 ## 2. Objeto del servicio
 
